@@ -22,7 +22,7 @@ The [component inventory](https://github.com/CraysWorld/crays-platform/blob/main
 - [crays-openclaw source index](https://github.com/CraysWorld/crays-openclaw/blob/main/CURRENT_SOURCE_BRANCHES.json) (private): independently owned branches and exact additional source checkpoints.
 - [Public product/component map](https://github.com/CraysWorld/crays-platform/blob/main/docs/component-inventory.md): Chuck/OpenClaw/skills, Gym and nutrition, Buzz, Core, business services and native work.
 
-The 28 November source pass preserved 2,896 additional exact files in three private checkpoint branches, plus five exact code files from the latest retained public Club release archive in a fourth repository. The latter is a code slice, not its full buildroot or content corpus.
+The 28 November source pass preserved **3,465 additional exact source files (53,855,147 bytes)** across four private checkpoint branches: 2,896 existing project/skill/native inputs, five public Club release code files, and 564 code bodies read from actual AWS mounts. The manifests and archives retain exact hashes; a checkpoint remains distinct from a full buildroot or content corpus.
 
 ## Source is distinct from a release
 
@@ -32,6 +32,6 @@ Automatic branch builds and automatic branch creation for the shared Amplify app
 
 ## Remaining coverage
 
-Twenty-two selected SaaS files remain withheld for credential/fixture review, and seven selected-manifest pin mismatches remain unqualified. The broader AWS mount/source hash audit has explicit exclusions and does not establish complete image-layer, provider-distribution, dependency or preferred-source coverage. Current Gym/Club working changes, protected bindings and corpus/media rights keep their own evidence.
+Twenty-two selected SaaS files and five actual AWS source bodies remain withheld for credential/private-key/fixture review; matched patterns are not asserted to be live credentials. Seven selected-manifest pin mismatches remain unqualified. The broader AWS mount/source hash audit has explicit exclusions and does not establish complete image-layer, provider-distribution, dependency or preferred-source coverage. Current Gym/Club working changes, protected bindings and corpus/media rights keep their own evidence.
 
 GitHub therefore has additional verified current source, but **complete latest-source coverage across AWS, XXL and XL is not yet certified**. Credentials, customer records, private health data, database dumps and private runtime bindings are not source material for public GitHub.
