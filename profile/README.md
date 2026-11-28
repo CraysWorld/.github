@@ -2,9 +2,9 @@
 
 ### Connecting people, places and the teams behind them.
 
-CRAYS develops a connected digital environment for community, hospitality and everyday life. It brings together personal tools, memberships, places, activities and the business software used to run them.
+CRAYS connects people, places and everyday services through its own **Core, GraphQL APIs and service adapters**. This shared foundation links personal assistance, memberships, training, stays, activities and the work behind them.
 
-A member, a guest and a venue operator interact with the same place in different ways. CRAYS builds the applications that connect those perspectives: discovering a place, managing membership, planning an experience, exchanging messages and handling the work behind a service.
+A person can discover a place, plan a stay, train, meet people and use services within a connected account experience. Operators work with the related bookings, relationships, documents, tasks and financial records. CRAYS carries identity, permissions and business context between those perspectives and the responsible specialist systems.
 
 **Agentic Life** is the product direction behind that connection. Someone can describe an intention—such as a stay with training, work and people to meet—and receive help turning it into choices, authorised actions and traceable results. Chuck is the personal-assistance experience, supported by OpenClaw, CRAYS skills and controlled connections to the services people use.
 
@@ -77,11 +77,12 @@ The programme brings together **CRAYS TRAIN** for training continuity, **wger an
 
 Consider an activity offered by a club. A member needs to discover it, see the relevant details and receive a clear booking result. The operator needs to manage the offer, track the order and handle the related accounting or follow-up work.
 
-CRAYS develops the connections between those steps. It combines its own applications, account rules and integration code with established open-source systems:
+CRAYS develops the connections between those steps. It combines its own applications, account rules and integration code with specialist systems, data providers and open-source software:
 
 | System | Its role |
 | --- | --- |
 | **Buzz** | Events, programmes, schedules, speakers and participation. |
+| **Foursquare** | Place discovery and governed Spot source/import workflows. |
 | **Frappe / ERPNext** | Business administration, finance and accounting. |
 | **Nextcloud** | Files, documents and collaboration. |
 | **Nostr and Primal-derived applications** | Social communication and network experiences. |
@@ -89,6 +90,7 @@ CRAYS develops the connections between those steps. It combines its own applicat
 | **Plane** | Projects, tasks and operational follow-up. |
 | **Postiz** | Social publishing and delivery. |
 | **Qlo** | Hospitality content and accommodation-related integration. |
+| **Targomo** | Location intelligence, travel-time areas and routing for Property Intelligence. |
 | **TRAIN, wger and OpenWearables** | Training, exercise/nutrition and wearable-data integration. |
 | **Twenty** | Customer relationships, companies and commercial follow-up. |
 | **Vendure** | Commerce, carts and orders. |
@@ -106,7 +108,7 @@ The example explains the product direction. Individual integration guides descri
 | Association and network | [Org](https://github.com/CraysWorld/crays-org) and [Net](https://github.com/CraysWorld/crays-web-codex). |
 | Wider portfolio | Fund, World, Award and Fun; see the [website map](https://github.com/CraysWorld/.github/blob/main/docs/repository-structure.md#eleven-website-compositions). |
 
-**[CRAYS Pro](https://www.crays.pro)** introduces the business concepts and the ways property owners, franchise candidates, operators, investors, vendors and suppliers can get involved. Its Property Intelligence direction connects property and location evidence with separate format assessments, economics, design and the work towards opening a location.
+**[CRAYS Pro](https://www.crays.pro)** introduces the business concepts and the ways property owners, franchise candidates, operators, investors, vendors and suppliers can get involved. Its Property Intelligence direction connects property and location evidence with separate format assessments, economics, design and the work towards opening a location. **Targomo** supplies location-intelligence capabilities such as travel-time areas and routing; CRAYS connects that evidence to its own property cases and format decisions.
 
 Some repositories are private. The [repository guide](https://github.com/CraysWorld/.github/blob/main/docs/repositories.md) explains their purpose and where related public code can be found.
 
