@@ -53,7 +53,7 @@ Club, Coffee and Gym connect community with physical places and activities. Thei
 
 The planned Connections experience distinguishes **Socializing, Business and Dating**, locally at a venue or across selected communities. People choose their purpose and visibility; introductions depend on consent from both sides.
 
-Personal brings **VIF conversations, Explore, Spots** and individual tools into one workspace. **Chuck** is the personal-assistance part of this work. **OpenClaw** supplies underlying agent components; it is one part of the implementation behind Chuck. Place-discovery development focuses on **Foursquare**.
+Personal brings **VIF conversations, Explore, Spots** and individual tools into one workspace. **Chuck** is the personal-assistance part of this work. **OpenClaw** supplies underlying agent components; it is one part of the implementation behind Chuck. **WhiteNoise and Marmot / MLS** are part of the private-messaging direction for conversations and groups; Nostr provides the network foundation. Place-discovery development focuses on **Foursquare**.
 
 [Personal and Chuck](https://github.com/CraysWorld/crays-platform/blob/main/docs/services/personal-and-chuck.md) · [Member and Club source](https://github.com/CraysWorld/crays-platform/blob/main/apps/web/README.md) · [Mobile projects](https://github.com/CraysWorld/.github/blob/main/docs/repositories.md#mobile-applications)
 
@@ -94,6 +94,7 @@ CRAYS develops the connections between those steps. It combines its own applicat
 | **TRAIN, wger and OpenWearables** | Training, exercise/nutrition and wearable-data integration. |
 | **Twenty** | Customer relationships, companies and commercial follow-up. |
 | **Vendure** | Commerce, carts and orders. |
+| **WhiteNoise and Marmot / MLS** | Private conversations and encrypted group-messaging integration. |
 
 The example explains the product direction. Individual integration guides describe the available implementation and remaining work. The [component map](https://github.com/CraysWorld/crays-platform/blob/main/docs/component-inventory.md) connects the wider product scope to source and observed AWS services.
 
