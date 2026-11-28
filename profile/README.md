@@ -51,9 +51,15 @@ A request can become a map, a training plan, an event choice, a document or a bo
 
 Gym covers training plans, exercise discovery, workout recording, nutrition, recipes, wearable imports, sleep and recovery views, progress, habits, coaching, private reports, classes, membership, the Gym shop and studio operations.
 
-The programme brings together **CRAYS TRAIN, wger, OpenWearables, Apple Health and other wearable connections**, exercise/media sources and recipe/nutrition corpus work. Its retained provider register also names **OpenTrain, OpenBody, OpenSet and RepDB**. Their exact implementation and availability are explained in the linked guide.
+The programme brings together **CRAYS TRAIN** for training continuity, **wger and RepDB** for exercise/food and media integration, **OpenBody and OpenSet** for exercise identities and workout exchange, and **OpenWearables, Apple Health and other wearable connections** for permitted health data. **Nutrition1M+ and Recipe1M+** extend the nutrition, recipe, ingredient, portion and image work.
 
 [Gym tools and member journeys](https://github.com/CraysWorld/crays-platform/blob/main/docs/services/gym-training-health.md)
+
+## The shared Core connects the experience
+
+CRAYS Core and its Business Context Graph connect a person to the relevant account, organisation, membership, property and purpose. The applications use that context to work with specialist services while keeping private health data, business records and social activity under their respective permissions.
+
+Personal includes **VIF conversations, Explore, Spots and Chuck**. Member connects Club and Gym journeys; Work connects the operator's tasks, relationships, documents, events and financial follow-up. Separate native applications carry the device-specific experience.
 
 ## The work behind an experience
 
