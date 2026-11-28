@@ -6,7 +6,17 @@ CRAYS develops a connected digital environment for community, hospitality and ev
 
 A member, a guest and a venue operator interact with the same place in different ways. CRAYS builds the applications that connect those perspectives: discovering a place, managing membership, planning an experience, exchanging messages and handling the work behind a service.
 
+**Agentic Life** is the product direction behind that connection. Someone can describe an intention—such as a stay with training, work and people to meet—and receive help turning it into choices, authorised actions and traceable results. Chuck is the personal-assistance part of that experience.
+
+[Read the product vision](https://github.com/CraysWorld/crays-platform/blob/main/docs/product-vision.md)
+
 [Explore the platform](https://github.com/CraysWorld/crays-platform) · [Find a repository](https://github.com/CraysWorld/.github/blob/main/docs/repositories.md) · [Contribute](https://github.com/CraysWorld/crays-platform/blob/main/CONTRIBUTING.md)
+
+## Four businesses, connected through shared applications
+
+**Clubs, Gym, Coffee and Shop/Retail** are the four customer businesses: hospitality and community, training and wellbeing, food and drink, and shopping. Each has its own customer journey and operating needs.
+
+Personal, Member and Work are the application areas connecting those businesses. Pro provides the professional entry point for the network.
 
 ## What we are building
 
@@ -22,6 +32,8 @@ The websites introduce each concept. The shared Member area connects the account
 ## People and places
 
 Club, Coffee and Gym connect community with physical places and activities. Their digital experiences cover discovery, membership and the relationship between a person and a venue.
+
+The planned Connections experience distinguishes **Socializing, Business and Dating**, locally at a venue or across selected communities. People choose their purpose and visibility; introductions depend on consent from both sides.
 
 Personal brings places, conversations and individual tools into one workspace. **Chuck** is the personal-assistance part of this work. **OpenClaw** supplies underlying agent components; it is one part of the implementation behind Chuck. Place-discovery development focuses on **Foursquare**.
 
@@ -56,7 +68,7 @@ The example explains the product direction. Individual integration guides descri
 | Association and network | [Org](https://github.com/CraysWorld/crays-org) and [Net](https://github.com/CraysWorld/crays-web-codex). |
 | Wider portfolio | Fund, World, Award and Fun; see the [website map](https://github.com/CraysWorld/.github/blob/main/docs/repository-structure.md#eleven-website-compositions). |
 
-**[CRAYS Pro](https://www.crays.pro)** introduces the business concepts and the ways property owners, franchise candidates, operators, investors, vendors and suppliers can get involved.
+**[CRAYS Pro](https://www.crays.pro)** introduces the business concepts and the ways property owners, franchise candidates, operators, investors, vendors and suppliers can get involved. Its Property Intelligence direction connects property and location evidence with separate format assessments, economics, design and the work towards opening a location.
 
 Some repositories are private. The [repository guide](https://github.com/CraysWorld/.github/blob/main/docs/repositories.md) explains their purpose and where related public code can be found.
 
