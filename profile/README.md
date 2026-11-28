@@ -6,7 +6,7 @@ CRAYS develops a connected digital environment for community, hospitality and ev
 
 A member, a guest and a venue operator interact with the same place in different ways. CRAYS builds the applications that connect those perspectives: discovering a place, managing membership, planning an experience, exchanging messages and handling the work behind a service.
 
-**Agentic Life** is the product direction behind that connection. Someone can describe an intention—such as a stay with training, work and people to meet—and receive help turning it into choices, authorised actions and traceable results. Chuck is the personal-assistance part of that experience.
+**Agentic Life** is the product direction behind that connection. Someone can describe an intention—such as a stay with training, work and people to meet—and receive help turning it into choices, authorised actions and traceable results. Chuck is the personal-assistance experience, supported by OpenClaw, CRAYS skills and controlled connections to the services people use.
 
 [Read the product vision](https://github.com/CraysWorld/crays-platform/blob/main/docs/product-vision.md)
 
@@ -39,6 +39,22 @@ Personal brings places, conversations and individual tools into one workspace. *
 
 [Personal and Chuck](https://github.com/CraysWorld/crays-platform/blob/main/docs/services/personal-and-chuck.md) · [Member and Club source](https://github.com/CraysWorld/crays-platform/blob/main/apps/web/README.md) · [Mobile projects](https://github.com/CraysWorld/.github/blob/main/docs/repositories.md#mobile-applications)
 
+## Chuck, OpenClaw and skills
+
+**Chuck** connects conversation with useful actions across personal life, training, places and operator work. **OpenClaw** provides the agent foundation; CRAYS adds account and business context, approved skills, permissions, workflows and traceable results. The scope includes web and native interfaces, memory controls, communication channels and the separate Hermes evaluation-lab direction.
+
+A request can become a map, a training plan, an event choice, a document or a booking action. Each tool acts within the person's permitted context and the responsible service's rules.
+
+[Chuck, OpenClaw and skills](https://github.com/CraysWorld/crays-platform/blob/main/docs/services/agents-and-skills.md)
+
+## Gym is a complete member and studio experience
+
+Gym covers training plans, exercise discovery, workout recording, nutrition, recipes, wearable imports, sleep and recovery views, progress, habits, coaching, private reports, classes, membership, the Gym shop and studio operations.
+
+The programme brings together **CRAYS TRAIN, wger, OpenWearables, Apple Health and other wearable connections**, exercise/media sources and recipe/nutrition corpus work. Its retained provider register also names **OpenTrain, OpenBody, OpenSet and RepDB**. Their exact implementation and availability are explained in the linked guide.
+
+[Gym tools and member journeys](https://github.com/CraysWorld/crays-platform/blob/main/docs/services/gym-training-health.md)
+
 ## The work behind an experience
 
 Consider an activity offered by a club. A member needs to discover it, see the relevant details and receive a clear booking result. The operator needs to manage the offer, track the order and handle the related accounting or follow-up work.
@@ -47,6 +63,10 @@ CRAYS develops the connections between those steps. It combines its own applicat
 
 | System | Its role |
 | --- | --- |
+| **OpenClaw and CRAYS skills** | Agent orchestration and approved tools behind Chuck. |
+| **TRAIN, wger and OpenWearables** | Training, exercise/nutrition and wearable-data integration. |
+| **Buzz** | Events, programmes, schedules, speakers and participation. |
+| **Twenty** | Customer relationships, companies and commercial follow-up. |
 | **Vendure** | Commerce, carts and orders. |
 | **Qlo** | Hospitality content and accommodation-related integration. |
 | **Frappe / ERPNext** | Business administration, finance and accounting. |
@@ -55,7 +75,7 @@ CRAYS develops the connections between those steps. It combines its own applicat
 | **Postiz** | Social publishing and delivery. |
 | **Nostr and Primal-derived applications** | Social communication and network experiences. |
 
-The example explains the product direction. Individual integration guides describe the available implementation and remaining work.
+The example explains the product direction. Individual integration guides describe the available implementation and remaining work. The [component map](https://github.com/CraysWorld/crays-platform/blob/main/docs/component-inventory.md) connects the wider product scope to source and observed AWS services.
 
 [Explore the integrations](https://github.com/CraysWorld/crays-platform/blob/main/docs/services/README.md) · [Understand the architecture](https://github.com/CraysWorld/crays-platform/blob/main/docs/architecture.md) · [View the architecture diagram](https://github.com/CraysWorld/.github/blob/main/docs/architecture-overview.md)
 
