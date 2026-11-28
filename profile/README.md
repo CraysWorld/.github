@@ -53,7 +53,7 @@ Club, Coffee and Gym connect community with physical places and activities. Thei
 
 The planned Connections experience distinguishes **Socializing, Business and Dating**, locally at a venue or across selected communities. People choose their purpose and visibility; introductions depend on consent from both sides.
 
-Personal brings **VIF conversations, Explore, Spots** and individual tools into one workspace. **Chuck** is the personal-assistance part of this work. **OpenClaw** supplies underlying agent components; it is one part of the implementation behind Chuck. **WhiteNoise and Marmot / MLS** are part of the private-messaging direction for conversations and groups; Nostr provides the network foundation. Place-discovery development focuses on **Foursquare**.
+Personal brings **VIF conversations, Explore, Spots** and individual tools into one workspace. **Chuck** is the personal-assistance part of this work. **OpenClaw** supplies underlying agent components; it is one part of the implementation behind Chuck. **WhiteNoise and Marmot / MLS** are part of the private-messaging direction for conversations and groups; Nostr provides the network foundation. Voice and video calling has its own **Nospeak-derived Nostr signaling and WebRTC** integration. **Olas** informs Stories, **diVine** informs short-video Reels, and **Blossom** handles the media-storage boundary. The CRAYS relay-fleet implementation uses fiatjaf’s **Khatru**. Place-discovery development focuses on **Foursquare**.
 
 [Personal and Chuck](https://github.com/CraysWorld/crays-platform/blob/main/docs/services/personal-and-chuck.md) · [Member and Club source](https://github.com/CraysWorld/crays-platform/blob/main/apps/web/README.md) · [Mobile projects](https://github.com/CraysWorld/.github/blob/main/docs/repositories.md#mobile-applications)
 
@@ -81,11 +81,16 @@ CRAYS develops the connections between those steps. It combines its own applicat
 
 | System | Its role |
 | --- | --- |
+| **Blossom** | Media storage and delivery for social content and private attachments. |
 | **Buzz** | Events, programmes, schedules, speakers and participation. |
+| **diVine** | Short-video and Reel publishing/playback reference. |
 | **Foursquare** | Place discovery and governed Spot source/import workflows. |
 | **Frappe / ERPNext** | Business administration, finance and accounting. |
+| **Khatru (fiatjaf)** | Nostr relay framework behind the CRAYS relay-fleet implementation. |
 | **Nextcloud** | Files, documents and collaboration. |
+| **Nospeak / Nostr WebRTC** | Voice/video-call signaling reference and CRAYS calling integration. |
 | **Nostr and Primal-derived applications** | Social communication and network experiences. |
+| **Olas** | Story creation, media viewing and publishing reference. |
 | **OpenClaw and CRAYS skills** | Agent orchestration and approved tools behind Chuck. |
 | **Plane** | Projects, tasks and operational follow-up. |
 | **Postiz** | Social publishing and delivery. |
@@ -98,7 +103,7 @@ CRAYS develops the connections between those steps. It combines its own applicat
 
 The example explains the product direction. Individual integration guides describe the available implementation and remaining work. The [component map](https://github.com/CraysWorld/crays-platform/blob/main/docs/component-inventory.md) connects the wider product scope to source and observed AWS services.
 
-[Explore the integrations](https://github.com/CraysWorld/crays-platform/blob/main/docs/services/README.md) · [Understand the architecture](https://github.com/CraysWorld/crays-platform/blob/main/docs/architecture.md) · [View the architecture diagram](https://github.com/CraysWorld/.github/blob/main/docs/architecture-overview.md)
+[Messaging, calls, Stories, Reels and relays](https://github.com/CraysWorld/crays-platform/blob/main/docs/services/network.md) · [Explore the integrations](https://github.com/CraysWorld/crays-platform/blob/main/docs/services/README.md) · [Understand the architecture](https://github.com/CraysWorld/crays-platform/blob/main/docs/architecture.md) · [View the architecture diagram](https://github.com/CraysWorld/.github/blob/main/docs/architecture-overview.md)
 
 ## Websites and business concepts
 
