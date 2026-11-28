@@ -69,17 +69,17 @@ CRAYS develops the connections between those steps. It combines its own applicat
 
 | System | Its role |
 | --- | --- |
-| **OpenClaw and CRAYS skills** | Agent orchestration and approved tools behind Chuck. |
-| **TRAIN, wger and OpenWearables** | Training, exercise/nutrition and wearable-data integration. |
 | **Buzz** | Events, programmes, schedules, speakers and participation. |
+| **Frappe / ERPNext** | Business administration, finance and accounting. |
+| **Nextcloud** | Files, documents and collaboration. |
+| **Nostr and Primal-derived applications** | Social communication and network experiences. |
+| **OpenClaw and CRAYS skills** | Agent orchestration and approved tools behind Chuck. |
+| **Plane** | Projects, tasks and operational follow-up. |
+| **Postiz** | Social publishing and delivery. |
+| **Qlo** | Hospitality content and accommodation-related integration. |
+| **TRAIN, wger and OpenWearables** | Training, exercise/nutrition and wearable-data integration. |
 | **Twenty** | Customer relationships, companies and commercial follow-up. |
 | **Vendure** | Commerce, carts and orders. |
-| **Qlo** | Hospitality content and accommodation-related integration. |
-| **Frappe / ERPNext** | Business administration, finance and accounting. |
-| **Plane** | Projects, tasks and operational follow-up. |
-| **Nextcloud** | Files, documents and collaboration. |
-| **Postiz** | Social publishing and delivery. |
-| **Nostr and Primal-derived applications** | Social communication and network experiences. |
 
 The example explains the product direction. Individual integration guides describe the available implementation and remaining work. The [component map](https://github.com/CraysWorld/crays-platform/blob/main/docs/component-inventory.md) connects the wider product scope to source and observed AWS services.
 
