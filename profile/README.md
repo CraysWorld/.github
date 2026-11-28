@@ -29,13 +29,31 @@ Personal, Member and Work are the application areas connecting those businesses.
 
 The websites introduce each concept. The shared Member area connects the account-based experiences through [one Member sign-in](https://member.crays.world), with access determined by the person's membership and role.
 
+## Core, GraphQL and adapters
+
+CRAYS's own platform connects the applications with specialist software. **Core** supplies the shared business context; **GraphQL** is the application API; **adapters** translate permitted actions and results between CRAYS and each service.
+
+| CRAYS layer | Its role |
+| --- | --- |
+| **Core / Business Context Graph** | Connects people, accounts, organisations, properties, memberships and their relationships. Resolves the scope and permissions relevant to an action. |
+| **GraphQL and application BFFs** | Give web, mobile and agent clients defined queries and commands. Validate the request and expose the permitted application view. |
+| **Service adapters and gateways** | Connect to systems such as Vendure, Qlo, ERPNext, Buzz, Twenty, Plane and Nextcloud through their own contracts and identities. |
+| **Workflows, events and receipts** | Link related actions, retain their outcomes and support follow-up, retries and reconciliation when a result is uncertain. |
+| **Data and access boundaries** | Keep business, membership, personal and health records under their relevant ownership and permissions across the platform and provider databases. |
+
+A member booking starts in an application, enters through its API, is checked against the person's account and property context, and reaches the responsible service through its adapter. The resulting order, capacity reservation and accounting entry stay related while retaining their distinct owners.
+
+Chuck and its OpenClaw skills use these same controlled business operations. The browser and the agent do not gain unrestricted provider or database access.
+
+[Architecture and API boundaries](https://github.com/CraysWorld/crays-platform/blob/main/docs/architecture.md) · [Adapters and service guides](https://github.com/CraysWorld/crays-platform/blob/main/docs/services/README.md) · [Architecture diagram](https://github.com/CraysWorld/.github/blob/main/docs/architecture-overview.md)
+
 ## People and places
 
 Club, Coffee and Gym connect community with physical places and activities. Their digital experiences cover discovery, membership and the relationship between a person and a venue.
 
 The planned Connections experience distinguishes **Socializing, Business and Dating**, locally at a venue or across selected communities. People choose their purpose and visibility; introductions depend on consent from both sides.
 
-Personal brings places, conversations and individual tools into one workspace. **Chuck** is the personal-assistance part of this work. **OpenClaw** supplies underlying agent components; it is one part of the implementation behind Chuck. Place-discovery development focuses on **Foursquare**.
+Personal brings **VIF conversations, Explore, Spots** and individual tools into one workspace. **Chuck** is the personal-assistance part of this work. **OpenClaw** supplies underlying agent components; it is one part of the implementation behind Chuck. Place-discovery development focuses on **Foursquare**.
 
 [Personal and Chuck](https://github.com/CraysWorld/crays-platform/blob/main/docs/services/personal-and-chuck.md) · [Member and Club source](https://github.com/CraysWorld/crays-platform/blob/main/apps/web/README.md) · [Mobile projects](https://github.com/CraysWorld/.github/blob/main/docs/repositories.md#mobile-applications)
 
@@ -54,12 +72,6 @@ Gym covers training plans, exercise discovery, workout recording, nutrition, rec
 The programme brings together **CRAYS TRAIN** for training continuity, **wger and RepDB** for exercise/food and media integration, **OpenBody and OpenSet** for exercise identities and workout exchange, and **OpenWearables, Apple Health and other wearable connections** for permitted health data. **Nutrition1M+ and Recipe1M+** extend the nutrition, recipe, ingredient, portion and image work.
 
 [Gym tools and member journeys](https://github.com/CraysWorld/crays-platform/blob/main/docs/services/gym-training-health.md)
-
-## The shared Core connects the experience
-
-CRAYS Core and its Business Context Graph connect a person to the relevant account, organisation, membership, property and purpose. The applications use that context to work with specialist services while keeping private health data, business records and social activity under their respective permissions.
-
-Personal includes **VIF conversations, Explore, Spots and Chuck**. Member connects Club and Gym journeys; Work connects the operator's tasks, relationships, documents, events and financial follow-up. Separate native applications carry the device-specific experience.
 
 ## The work behind an experience
 
