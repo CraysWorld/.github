@@ -2,6 +2,10 @@
 
 Documentation reconciled: **1 December 2026**. AWS/XXL observations below are dated 28 November; the XL follow-up is dated 1 December.
 
+The latest direct human scope is **GitHub only**, using available published Amplify/live-version evidence. XL and XXL are excluded from further access. Earlier cross-host observations below remain dated historical evidence.
+
+[Published version guide](published-versions.md) · [Exact deployment/source map](https://github.com/CraysWorld/crays-web/blob/main/DEPLOYED_VERSIONS_CURRENT.json)
+
 ## Where the software is observed
 
 AWS is the intended operating environment for CRAYS. The current cross-host check does **not** establish that every installed component has already moved there.
@@ -34,6 +38,12 @@ Automatic branch builds and automatic branch creation for the shared Amplify app
 
 The earlier 22 selected-file and five AWS-body reviews are complete. Nineteen selected files were retained exactly; three have clearly marked copies excluding private configuration slots. The five AWS bundles were retained unchanged after the matches were identified as format headers and public protocol identifiers. The seven source-pin deviations are now preserved as exact current working files with their prior pins, without asserting release adoption. The broader AWS mount/source hash audit has explicit exclusions and does not establish complete image-layer, provider-distribution, dependency or preferred-source coverage. Current Gym/Club working changes, protected bindings and corpus/media rights keep their own evidence.
 
-The XL catalogs establish retained historical sources and recovery records, not complete equality with current GitHub branches. The Windows records identify a historical 39-chat recovery archive; that private history is not application code for publication. Complete current XL/Windows source equality remains unverified.
+The XL catalogs establish retained historical sources and recovery records, not complete equality with current GitHub branches. The Windows records identify a historical 39-chat recovery archive; that private history is not application code for publication. These server/Windows inventories are outside the latest human scope; they are not requested continuation work.
 
 GitHub therefore has additional verified current source, but **complete latest-source coverage across AWS, XXL and XL is not yet certified**. Credentials, customer records, private health data, database dumps and private runtime bindings are not source material for public GitHub.
+
+## Current published-version follow-up — 1 December
+
+Shared Member Amplify job114 succeeded at GitHub commit1cf8a5fba1ac5f760ae97cfa406b39e13a471235. The separate public Club preview84 and production15 also succeeded at their CodeCommit commits. An additional [GitHub snapshot](https://github.com/CraysWorld/crays-web/tree/adf1e12b2f61b4066ba069ec33f745bbc479c2f4/release-snapshots/20261201) now preserves200 exact original source/helper files (2,447,641bytes) with independent Git object/hash readback. These are additional entries, separate from the28November totals above.
+
+No application build or deployment was started by this GitHub update. The public-site reading tool could not retrieve the tested live pages, so current live-domain byte equality is not claimed. A successful Amplify job and a source snapshot do not prove complete preferred-source/dependency closure for every original backend or artifact-only overlay.
