@@ -1,0 +1,15 @@
+# Find the published CRAYS versions
+
+The shared Member application and the public Club website have separate release histories. Their currently observed successful Amplify releases on **1 December 2026** are:
+
+| Application | Branch and successful job | Source commit |
+| --- | --- | --- |
+| Shared Member preview | preview · 114 | [1cf8a5fb](https://github.com/CraysWorld/crays-web/commit/1cf8a5fba1ac5f760ae97cfa406b39e13a471235) |
+| Public Club preview | preview · 84 | CodeCommit 2a883d35233190eba5c9c929d53765e3f574324a |
+| Public Club production | production · 15 | CodeCommit 369646213d3fb7f846c870b054c64d85712d0259 |
+
+The shared Member assembly is retained on [crays-web/preview](https://github.com/CraysWorld/crays-web/tree/preview). The separate [Club source snapshot](https://github.com/CraysWorld/crays-web/tree/adf1e12b2f61b4066ba069ec33f745bbc479c2f4/release-snapshots/20261201) preserves 200 exact text source/helper files with their original hashes. These repositories are private; their access controls remain unchanged.
+
+The [machine-readable version map](https://github.com/CraysWorld/crays-web/blob/main/DEPLOYED_VERSIONS_CURRENT.json) links the immutable deployment/source identities and records the observation limits. A successful deployment identifies a published build; it does not certify complete preferred source for every backend or artifact-only overlay, nor a complete customer-flow acceptance. The production descriptor names craysclub.com and www.craysclub.com; direct live-page retrieval was unavailable through the web-reading tool, so a fresh live-domain byte comparison is not claimed.
+
+[Understand CRAYS](https://github.com/CraysWorld) · [Component map](https://github.com/CraysWorld/crays-platform/blob/main/docs/component-inventory.md) · [Repository guide](repositories.md)
