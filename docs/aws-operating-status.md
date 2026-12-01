@@ -1,6 +1,6 @@
 # Source versions and deployment map
 
-Updated: **28 November 2026**.
+Documentation reconciled: **1 December 2026**. AWS/XXL observations below are dated 28 November; the XL follow-up is dated 1 December.
 
 ## Where the software is observed
 
@@ -10,7 +10,7 @@ The AWS application host has running commerce, hospitality, CRM, project, collab
 
 XXL still has a running **OpenWearables 0.7.0** stack and a **Buzz/Frappe Events** development stack, along with retained development/database services. These were directly observed on 28 November. Their presence must not be erased from the description merely because the target environment is AWS.
 
-The available XL observer explicitly permits only a fixed Member status command. A complete XL source/installation inventory was not obtained, and that access restriction was preserved.
+The separate Member observer permits only a fixed status command. On 1 December, the existing documented archive access was located and successfully used for bounded metadata reads. XL retains 12 archive catalogs and 23 running containers, including the wger provider/gateway, Member/Core services, Nextcloud test services and supporting databases. Installed OpenBody/OpenSet source and runtime manifests are also present. The old observer restriction is therefore not a general XL access blocker.
 
 The [component inventory](https://github.com/CraysWorld/crays-platform/blob/main/docs/component-inventory.md) gives the product roles and precise limits of the observations. Historical Vercel/Neon references do not establish a current dependency; conversely, this check does not certify that every old dependency or data source has been migrated.
 
@@ -22,7 +22,7 @@ The [component inventory](https://github.com/CraysWorld/crays-platform/blob/main
 - [crays-openclaw source index](https://github.com/CraysWorld/crays-openclaw/blob/main/CURRENT_SOURCE_BRANCHES.json) (private): independently owned branches and exact additional source checkpoints.
 - [Public product/component map](https://github.com/CraysWorld/crays-platform/blob/main/docs/component-inventory.md): Chuck/OpenClaw/skills, Gym and nutrition, Buzz, Core, business services and native work.
 
-The 28 November source pass preserved **3,465 additional exact source files (53,855,147 bytes)** across four private checkpoint branches: 2,896 existing project/skill/native inputs, five public Club release code files, and 564 code bodies read from actual AWS mounts. The manifests and archives retain exact hashes; a checkpoint remains distinct from a full buildroot or content corpus.
+The completed 28 November source pass preserved **4,858 file entries (107,968,599 bytes)** across four private checkpoint branches: **4,855 exact entries and three configuration-excluded counterparts**. This includes 569 actual AWS code bodies, five public Club release code files and 1,359 source files from the installed XXL OpenWearables/Buzz stacks. Completion archive/manifest Git object identities were matched to the local verified copies on 1 December. A checkpoint remains distinct from a full buildroot or content corpus.
 
 ## Source is distinct from a release
 
@@ -32,6 +32,8 @@ Automatic branch builds and automatic branch creation for the shared Amplify app
 
 ## Remaining coverage
 
-Twenty-two selected SaaS files and five actual AWS source bodies remain withheld for credential/private-key/fixture review; matched patterns are not asserted to be live credentials. Seven selected-manifest pin mismatches remain unqualified. The broader AWS mount/source hash audit has explicit exclusions and does not establish complete image-layer, provider-distribution, dependency or preferred-source coverage. Current Gym/Club working changes, protected bindings and corpus/media rights keep their own evidence.
+The earlier 22 selected-file and five AWS-body reviews are complete. Nineteen selected files were retained exactly; three have clearly marked copies excluding private configuration slots. The five AWS bundles were retained unchanged after the matches were identified as format headers and public protocol identifiers. The seven source-pin deviations are now preserved as exact current working files with their prior pins, without asserting release adoption. The broader AWS mount/source hash audit has explicit exclusions and does not establish complete image-layer, provider-distribution, dependency or preferred-source coverage. Current Gym/Club working changes, protected bindings and corpus/media rights keep their own evidence.
+
+The XL catalogs establish retained historical sources and recovery records, not complete equality with current GitHub branches. The Windows records identify a historical 39-chat recovery archive; that private history is not application code for publication. Complete current XL/Windows source equality remains unverified.
 
 GitHub therefore has additional verified current source, but **complete latest-source coverage across AWS, XXL and XL is not yet certified**. Credentials, customer records, private health data, database dumps and private runtime bindings are not source material for public GitHub.
